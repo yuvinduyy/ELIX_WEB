@@ -1,0 +1,514 @@
+body {
+    font-family: 'Arial', sans-serif; /* Change to the desired font */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background: url('Images/Top.jpg') no-repeat center center/cover;
+    height: 600px;
+    color: #fff;
+    padding: 190px 0;
+    text-align: center;
+    text-shadow: #b0aeb1;
+    animation: moveHeaderBackground 20s ease-in-out infinite;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif; /* New font for the header */
+    font-size: 4rem; /* Larger font size for the <h1> */
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Optional: Adds a shadow for extra emphasis */
+}
+
+/* You can include a different font family for the rest of the body text */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Other styles remain the same */
+
+/* Navigation Links */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Header Styles */
+/* Header Background Animation */
+@keyframes moveHeaderBackground {
+    0% {
+        background-position: center center;
+    }
+    50% {
+        background-position: left top;
+    }
+    100% {
+        background-position: center center;
+    }
+}
+
+/* Header Styles */
+header {
+    background: url('Images/Top.jpg') no-repeat center center/cover;
+    height: 190px; /* Adjust as needed */
+    color: #fff;
+    padding: 150px 0;
+    text-align: center;
+    text-shadow: #b0aeb1;
+    animation: moveHeaderBackground 20s ease-in-out infinite; /* Apply the background animation */
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif; /* New font for the header */
+    font-size: 4rem; /* Larger font size for the <h1> */
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Optional: Adds a shadow for extra emphasis */
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.nav-links li {
+    margin: 0 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffcd3c;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.nav-links li {
+    margin: 0 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffcd3c;
+}
+
+/* Hero Section */
+/* Hero Section Background Animation */
+@keyframes moveBackground {
+    0% {
+        background-position: center center;
+    }
+    50% {
+        background-position: left top;
+    }
+    100% {
+        background-position: center center;
+    }
+}
+
+/* Hero Section Styles */
+.hero-section {
+    background: url('Images/Head.jpg') no-repeat center center/cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    animation: moveBackground 15s ease-in-out infinite; /* Apply the background animation */
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-align: center;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.explore-btn {
+    background-color: #ffcd3c;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.explore-btn:hover {
+    background-color: #ffc107;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-align: center;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.explore-btn {
+    background-color: #ffcd3c;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.explore-btn:hover {
+    background-color: #ffc107;
+}
+
+/* Members Section */
+/* Members Section Background */
+.members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.9), rgba(0, 0, 0, 0.5)); /* Gradient background */
+    padding: 2rem; /* Adds padding around the section */
+    border-radius: 10px; /* Optional: Adds rounded corners to the section */
+}
+
+/* Individual Member Styling */
+.member {
+    text-align: center;
+    width: calc(25% - 1rem); 
+    min-width: 200px;
+    max-width: 250px;
+}
+
+.member img {
+    width: 280px;
+    height: 280px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Adjust layout for bottom row with 3 members */
+.members:last-child {
+    justify-content: center; /* Ensures the last row aligns to the center */
+}
+
+/* Fun Facts Section */
+.fun-fact-section {
+    background-color: #67676f;
+    font-family: fantasy;
+    color: white;
+    padding: 4rem 0; /* Ample vertical spacing */
+    text-align: center;
+    margin-top: 4rem; /* Space above the section */
+    width: 100%; /* Full-width section */
+    box-sizing: border-box; /* Ensures padding is included in the total width */
+}
+
+.fun-facts {
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    max-width: 1200px; /* Optional: Limits width of content for readability */
+    margin: 0 auto; /* Centers the content block within the section */
+    gap: 1rem; /* Adds space between cards */
+}
+
+.fact {
+    background: white;
+    color: #6c63ff;
+    padding: 1.5rem; /* Adds space inside each card */
+    margin: 0.5rem;
+    border-radius: 10px; /* Softer rounded corners */
+    flex: 1 1 calc(33.333% - 2rem); /* Flexible layout: 3 cards per row */
+    max-width: 350px; /* Optional: Ensures cards don’t become too wide */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Ensures content inside each card is centered */
+    min-width: 200px; /* Ensures cards remain legible on small screens */
+}
+
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-container div {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+.footer-container h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+}
+
+.footer-container p, .footer-container a {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bbb;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    border-top: 1px solid #555;
+    padding-top: 10px;
+}
+
+/*About us section*/
+
+
+
+
+
+
+
+
+form {
+    margin: 20px 0;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input, form textarea {
+    width: 50%;
+    padding: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background: #333;
+    align-self: center;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #555;
+}
+
+
+
+
+
+.comment {
+    text-align: center;
+}
+
+
+
+
+
+.about {
+    text-align: center;
+    color: rgb(0, 0, 0);
+
+
+}
+
+.about_table {
+    margin-left: auto;
+    margin-right: auto;
+    width: 52%;
+}
+
+
+
+/*Styles for Chords */
+.Chords {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 400px;
+  }
+
+  .Chords li {
+    text-align: center;
+    margin: 15px 0;
+  }
+
+  .Chords a {
+    text-decoration: none;
+    font-size: 1.2em;
+    color: #333;
+    font-weight: 600;
+    background-color: #ffd700;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .Chords a:hover {
+    background-color: #ffae00;
+    transform: scale(1.05);
+  }
+
+  .Chords_h2 {
+    font-family: fantasy;
+    font-size: 2em;
+    color: #000000;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+
+
+
+
+
+
+  .aboutt{
+    text-align: center;
+    color: aliceblue;
+  }
+
+
+  a{
+    color:rgb(64, 64, 64);   
+    background-color: transparent;
+    text-decoration: none;
+  }
+
+
+
+
+
+
+
+
+
+  /* Add animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Apply animations */
+.header h1,h1, .hero-content h2, .hero-content p {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.explore-btn {
+    animation: bounce 2s infinite;
+}
+
+.fact {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fact:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.member img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.aboutt {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Add interactivity for footer links */
+.footer-container a {
+    transition: color 0.3s ease-in-out;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
